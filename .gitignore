@@ -1,0 +1,5 @@
+# Maxfiy kalitlar
+*.pem
+*.key
+id_*
+.env
